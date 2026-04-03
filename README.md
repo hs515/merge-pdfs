@@ -1,4 +1,4 @@
-# PDF Merge
+# Merge PDFs
 
 A simple Python utility to merge multiple PDF files into a single PDF.
 
@@ -12,8 +12,8 @@ A simple Python utility to merge multiple PDF files into a single PDF.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/pdf_merge.git
-cd pdf_merge
+git clone https://github.com/yourusername/merge_pdfs.git
+cd merge_pdfs
 ```
 
 2. Install dependencies:
